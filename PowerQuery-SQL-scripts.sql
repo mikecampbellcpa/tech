@@ -34,20 +34,8 @@ from executivelevelanalysisunderreviewitems u
 	join executivelevelanalysisreviewstatuses e on e.id = u.executivelevelanalysisreviewstatusid
 where u.executivelevelanalysisreviewstatusid not in ('af1c600b-0609-41eb-bf80-dfdbdbcf0bcc') --complete
 and ce.emailaddress in (
-    'Hershey.Long@venminder.com',
-    'beacher.ward@venminder.com',
-    'chris.grant@venminder.com',
-    'erica.lane@venminder.com',
-    'jeff.theis@venminder.com',
-    'mike.meeks@venminder.com',
-    'noel.showers@venminder.com',
-    'travis.helton@venminder.com',
-    'tyler.helton@venminder.com',
     'mike.campbell@venminder.com',
-    'John.burton@venminder.com',
-    'greg.bowers@venminder.com',
-    'Thoppil.Sukumaran@venminder.com',
-	'Jennifer.Buckner@venminder.com'
+	'first.last@venminder.com'
     )
 	
 
@@ -71,9 +59,6 @@ join executivelevelanalyses e2 on e2.id = h.executivelevelanalysisid
 join executivelevelanalysistemplates e3 on e2.templateid = e3.id
 where e2.lastupdateddate >= current_date - interval '1 year'
 and ce.emailaddress like ('%@venminder.com%')
-
-
-
 
 --ELA QUEUE
 select
