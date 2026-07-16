@@ -1,16 +1,9 @@
-Below is your **step‑by‑step technical guide in clean Markdown**, written for CFO direct reports and data‑tech professionals. It highlights Sage Intelligence capability, Excel/Power Query as the bridge, and the fact that this workflow applies even to ProvideX‑based systems and other budget ERPs.
-
----
-
-# **Step‑by‑Step Technical Guide: Sage Intelligence → Power Query → Modern BI**
+## **Step‑by‑Step Technical Guide: Sage Intelligence → Power Query → Modern BI**
 
 This guide is written for finance analysts, senior accountants, and data‑tech professionals who support CFOs with reporting and analytics. The goal is to show how **Sage Intelligence**—even on the budget‑friendly ProvideX DB version—can act as a structured data source for **Power Query**, enabling real‑time dashboards without SQL Server or a data warehouse.
 
 Excel serves as the bridge between a legacy ERP and modern BI tools like Power BI.
-
----
-
-## **1. Confirm Sage Intelligence Container Structure**
+### **1. Confirm Sage Intelligence Container Structure**
 Sage Intelligence exposes normalized containers that unify multiple Sage tables into a single dataset.  
 A typical AR container includes:
 
@@ -22,8 +15,6 @@ These containers behave like a lightweight data mart: consistent keys, predictab
 
 If you want deeper container design guidance, explore **container modeling**.
 
----
-
 ## **2. Run the Sage Intelligence Report**
 Open the Sage Intelligence report that contains the normalized container.
 
@@ -34,9 +25,7 @@ This exposes the container directly to Power Query as a refreshable data source.
 
 For more detail on this step, see **Power Query ingestion**.
 
----
-
-## **3. Create a Lookup Table in Excel**
+### **3. Create a Lookup Table in Excel**
 Small dimension tables—like customer tiers—are easiest to maintain in Excel.
 
 Example structure:
@@ -52,9 +41,7 @@ Tables refresh cleanly and behave predictably inside Power Query.
 
 If you want help designing lookup tables, explore **lookup table best practices**.
 
----
-
-## **4. Import the Lookup Table into Power Query**
+### **4. Import the Lookup Table into Power Query**
 In Excel:
 
 1. Go to **Data → Get Data → From Table/Range**  
@@ -63,9 +50,7 @@ In Excel:
 
 This becomes your dimension table.
 
----
-
-## **5. Join RawData to the Lookup Table**
+### **5. Join RawData to the Lookup Table**
 Inside Power Query:
 
 1. Select the **RawData** query  
@@ -85,9 +70,7 @@ This creates a clean semantic layer that supports:
 
 If you want a deeper explanation of semantic layers, see **semantic modeling**.
 
----
-
-## **6. Build Aging Logic and DAX Measures**
+### **6. Build Aging Logic and DAX Measures**
 Once the model is loaded into Excel or Power BI:
 
 - Create aging buckets (0–30, 31–60, 61–90, 90+)  
@@ -98,9 +81,7 @@ This is where CFO‑level visibility emerges: tier‑based aging highlights conc
 
 For more examples, explore **DAX measure patterns**.
 
----
-
-## **7. Publish or Refresh**
+### **7. Publish or Refresh**
 You now have a refreshable BI workflow:
 
 - **Refresh Sage Intelligence** → updates RawData  
@@ -109,9 +90,7 @@ You now have a refreshable BI workflow:
 
 This works even in ProvideX environments and is transferrable to other budget ERPs that expose structured reports.
 
----
-
-## **8. Why This Matters for CFO Direct Reports**
+### **8. Why This Matters for CFO Direct Reports**
 This workflow teaches rising professionals how to:
 
 - Treat ERP reports as structured data sources  
@@ -121,7 +100,3 @@ This workflow teaches rising professionals how to:
 - Use Excel + Power Query as a bridge into Power BI  
 
 It’s a practical modernization path for organizations that need real‑time visibility but operate on legacy accounting platforms.
-
----
-
-If you want, I can extend this into a **full GitHub documentation set**, a **sample DAX library**, or a **CFO‑mentoring version** depending on how you plan to use it.
