@@ -1,3 +1,5 @@
+--DATA NORMALIZATION QUERIES FOR POWER BI
+
 --ELA View
 select ela.id, ela.templateid, e.description as ela_type, f.name, createddate, completeddate, statusid, e2. resultid, o.description as result
 from executivelevelanalyses ela
