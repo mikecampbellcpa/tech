@@ -1,3 +1,5 @@
+/*PERSONAL CODE SNIPPETS*/
+
 //Parameters using Named Cell Method
 filepath = Excel.CurrentWorkbook(){[Name="filepath"]}[Content]{0}[Column1],
 filename = Excel.CurrentWorkbook(){[Name="filename"]}[Content]{0}[Column1],
